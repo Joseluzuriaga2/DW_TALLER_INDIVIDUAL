@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Regístrate gratis y accede a todos los beneficios de nuestra plataforma." />
+  <title>Registro — Landing Page</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+
+  <link rel="stylesheet" href="variables.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+
+<body>
+
+<title>NextPhone — Reserva el futuro</title>
+
+<header class="header">
+  <div class="header__inner">
+    <div class="logo">
+      <span class="logo__icon">N</span>
+      <span class="logo__text">NextPhone</span>
+    </div>
+    <nav class="nav">
+      <a href="#main-content" class="nav__link">Modelos</a>
+      <a href="#registerForm" class="nav__link">Reserva</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="hero" id="main-content">
+    <div class="hero__inner">
+
+      <p class="hero__badge" aria-hidden="true"> Acceso gratuito</p>
+      <h1 class="hero__title">Crea tu cuenta hoy</h1>
+      <p class="hero__subtitle">
+        Únete en segundos y empieza a disfrutar de todos los beneficios.
+      </p>
+
+<div class="product-showcase">
+  <img src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?auto=format&fit=crop&w=800&q=80" 
+       alt="Nuevo Smartphone Pro" 
+       class="product-image">
+  
+  <div class="specs-grid">
+    <div class="spec-item">
+      <span class="spec-value">6.7"</span>
+      <span class="spec-label">Pantalla OLED</span>
+    </div>
+    <div class="spec-item">
+      <span class="spec-value">48MP</span>
+      <span class="spec-label">Cámara Pro</span>
+    </div>
+    <div class="spec-item">
+      <span class="spec-value">A17</span>
+      <span class="spec-label">Chip Biónico</span>
+    </div>
+  </div>
+</div>
+      <div class="card">
+
+        <div id="formWrap">
+          <form
+            id="registerForm"
+            class="form"
+            novalidate
+            aria-label="Formulario de registro"
+          >
+
+          
+            <div class="field">
+              <label class="field__label" for="nombre">
+                Nombre completo <span aria-hidden="true">*</span>
+              </label>
+              <input
+                class="field__input"
+                type="text"
+                id="nombre"
+                name="nombre"
+                placeholder="María González"
+                autocomplete="name"
+                aria-required="true"
+                aria-describedby="nombreError"
+              />
+              <span class="field__error" id="nombreError" role="alert" aria-live="polite"></span>
+            </div>
+
+        
+            <div class="field">
+              <label class="field__label" for="email">
+                Correo electrónico <span aria-hidden="true">*</span>
+              </label>
+              <input
+                class="field__input"
+                type="email"
+                id="email"
+                name="email"
+                placeholder="maria@ejemplo.com"
+                autocomplete="email"
+                aria-required="true"
+                aria-describedby="emailError"
+              />
+              <span class="field__error" id="emailError" role="alert" aria-live="polite"></span>
+            </div>
+
+           
+            <div class="field">
+              <label class="field__label" for="telefono">
+                Teléfono <span aria-hidden="true">*</span>
+              </label>
+              <input
+                class="field__input"
+                type="tel"
+                id="telefono"
+                name="telefono"
+                placeholder="0987654321"
+                autocomplete="tel"
+                inputmode="numeric"
+                maxlength="15"
+                aria-required="true"
+                aria-describedby="telefonoError"
+              />
+              <span class="field__error" id="telefonoError" role="alert" aria-live="polite"></span>
+            </div>
+
+         
+            <div class="field">
+              <label class="field__label" for="password">
+                Contraseña <span aria-hidden="true">*</span>
+              </label>
+              <input
+                class="field__input"
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Mínimo 6 caracteres"
+                autocomplete="new-password"
+                aria-required="true"
+                aria-describedby="passwordError"
+              />
+              <span class="field__error" id="passwordError" role="alert" aria-live="polite"></span>
+            </div>
+
+            
+            <button
+              class="btn btn--accent btn--full form__submit"
+              type="submit"
+              aria-label="Crear cuenta"
+            >
+              Crear cuenta →
+            </button>
+
+          </form>
+        </div>
+
+      
+        <div class="form__success" id="successMsg" aria-live="polite">
+          <div class="form__success__icon" aria-hidden="true">✓</div>
+          <h2 class="form__success__title">¡Registro exitoso!</h2>
+          <p class="form__success__text">
+            Hemos recibido tus datos correctamente.<br />
+            Pronto recibirás un correo de confirmación.
+          </p>
+          <button
+            class="btn btn--primary"
+            onclick="location.reload()"
+            aria-label="Volver al formulario"
+          >
+            Volver al inicio
+          </button>
+        </div>
+
+      </div><!-- /card -->
+
+    </div>
+  </main>
+
+
+  <footer class="footer">
+    <p>
+      &copy; <time datetime="2026">2026</time> NextPhone ·
+      <a href="#" aria-label="Política de privacidad">Privacidad</a> ·
+      <a href="#" aria-label="Términos de uso">Términos</a>
+    </p>
+  </footer>
+
+
+  <script src="app.js"></script>
+
+</body>
+</html>
